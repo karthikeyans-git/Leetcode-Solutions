@@ -20,7 +20,7 @@ public:
         for(int i=1;i<preorder.size();i++){
             TreeNode *newnode=new TreeNode(preorder[i]);
             if(preorder[i]>st.top()->val){
-                while(!st.empty() && preorder[i]>st.top()->val){
+                while(!st.empty() && preorder[i]>=st.top()->val){
                     temp=st.top();
                     st.pop();
                 }
