@@ -16,14 +16,15 @@ public:
     void dfs(TreeNode* root){
         if(root==NULL) return;
         dfs(root->left);
-        newroot->right=new TreeNode(root->val);
-        newroot=newroot->right;
+        root->left=NULL;
+        h->right=root;
+        h=h->right;
         dfs(root->right);
         
     }
     TreeNode* increasingBST(TreeNode* root) {
         dfs(root);
-        return h->right;
+        return newroot->right;
         
     }
 };
